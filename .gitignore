@@ -1,0 +1,23 @@
+# Files that are not part of the Week 6 Challenge hand-in.
+# Do NOT list the graded files here: assistant.py, challenge.ipynb, index.json, citations.json,
+# evaluation.json, runs.json, access-test.json, injection-test.json, decision.md, guidance-row.json.
+
+# Working notes / plan (not part of the assignment)
+SOLUTION-PLAN.md
+
+# Python caches (created when the notebook imports assistant.py and given/)
+__pycache__/
+*.py[cod]
+
+# Notebook / editor / OS clutter
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+
+# Local MLflow store (only if MLflow runs outside Databricks)
+mlruns/
+
+# Optional Workstation route artifacts (local CLI config, env files)
+.env
+.databrickscfg
